@@ -12,17 +12,17 @@
 |---|---|
 | Promotion / groupe | 19 B|
 | Date du TD |15/12/2026 |
-| Dépôt Git (URL) |https://github.com/LafatraRandria/ecommerce.git|
+| Dépôt Git (URL) |https://github.com/harenarimalala-07/ETU004887-ETU004784-TD-ecommerce-etudiant.git|
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | https://192.168.20.5/ETU004828/ecommerce-20261215.git|
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://192.168.20.5/ETU004887/ecommerce-20261215|
 
 ### Membres du groupe
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 |RABARIJAONA | Harena Arimalala| 4887 | harenarimalala@gmail.com| harenarimalala-07|
+| 2 |NOHASOAVINA |Anay Brown Joseph | 4784| anayhnhsn@gmail.com|Anayh-Nhsn |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -34,9 +34,9 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Anay |IA | | |
-| 1 | Table `categorie`, menu issu de la base | | | | |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Anay |IA |termine | |
+| 1 | Table `categorie`, menu issu de la base |Harena |cours |termine | |
+| 2 | Table `produit`, liste des produits d'une catégorie |Harena |cours |termine | |   
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
 | 5 | Backoffice : modification | | | | |
